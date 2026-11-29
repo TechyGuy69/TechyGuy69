@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <div align="center">
-  <img src="assets/banner.svg" alt="Usnish Banerjee - developer banner" width="100%" />
+  <img src="banner.png" alt="Usnish Banerjee - developer banner" width="100%" />
 </div>
 
 <!-- Typing animation -->
