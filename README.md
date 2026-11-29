@@ -103,16 +103,11 @@ I'm a developer from India who loves turning ideas into working products — fro
 
 <p align="center"> <img height="170" src="https://github-readme-stats.shion.dev/api?username=TechyGuy69&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" /> <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=TechyGuy69&theme=gotham&hide_border=true&layout=compact" alt="Top languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=TechyGuy69&theme=gotham&hide_border=true" alt="GitHub streak" /> </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TechyGuy69&theme=gotham&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="trophies" />
-</p>
 
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/36bcf7/TechyGuy69" alt="Contribution graph" width="90%" />
+  <img src="contribution.svg" alt="Contribution graph" width="90%" />
 </p>
 
 ---
