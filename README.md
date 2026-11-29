@@ -119,7 +119,7 @@ I'm a developer from India who loves turning ideas into working products — fro
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TechyGuy69&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/36bcf7/TechyGuy69" alt="Contribution graph" width="90%" />
 </p>
 
 ---
@@ -144,8 +144,7 @@ I'm a developer from India who loves turning ideas into working products — fro
 | ------- | ----------- | ---- |
 | [**AuraStream**](https://github.com/TechyGuy69/AuraStream) | Currently building, add a one-line description | _add stack_ |
 | [**Project Two**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `React` `TypeScript` |
-| [**Project Two**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Python` `PyTorch` |
-| [**Project Three**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Firebase` `Tailwind` |
+| [**Project Three**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Python` `PyTorch` |
 
 ---
 
