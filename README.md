@@ -32,9 +32,9 @@ I'm a developer from India who loves turning ideas into working products — fro
 
 - 🔭 Currently working on: **[AuraStream](https://github.com/TechyGuy69/AuraStream)**
 - 🌱 Currently learning: **Machine Learning, System Design, building full projects end to end**
-- 🤝 Open to collaborating on: **open source, web apps, AI/ML projects, software development**
+- 🤝 Open to collaborating on: **Open Source, Web Apps, AI/ML Projects, Software Development**
 - 💬 Ask me about: **React, TypeScript, Python, cloud deployments, Firebase/Supabase, or any other tech problem**
-- 🎨 Also into: **design, video editing and tech fixing (Photoshop, Illustrator, Premiere Pro, After Effects)**
+- 🎨 Also into: **Design, Video editing and Tech Guidance**
 - ⚡ Fun fact: **I can repair computers, laptops and mobile phones**
 
 ---
