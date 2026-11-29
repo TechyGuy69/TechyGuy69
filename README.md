@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Usnish%20Banerjee&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Cloud%20%7C%20AI%2FML%20Developer&descAlignY=58&descSize=18" alt="header" />
+  <img src="assets/banner.svg" alt="Usnish Banerjee - developer banner" width="100%" />
 </div>
 
 <!-- Typing animation -->
@@ -15,6 +15,7 @@
   <a href="https://linkedin.com/in/usnishb"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/me_usb1014"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="mailto:banerjeeusnish2@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://youtube.com/channel/UCwhJOlkcs2_d00tUUWEXKEg"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://buymeacoffee.com/techyguy69"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/></a>
 </p>
 
@@ -29,12 +30,12 @@
 
 I'm a developer from India who loves turning ideas into working products — from clean front-ends to cloud-deployed back-ends and ML experiments.
 
-- 🔭 Currently working on: **_add your current project here_**
-- 🌱 Currently learning: **_add what you're learning, e.g. System Design, Rust, LLM apps_**
-- 🤝 Open to collaborating on: **open source, web apps, AI/ML projects**
-- 💬 Ask me about: **React, TypeScript, Python, cloud deployments, Firebase/Supabase**
-- 🎨 Also into: **design & video editing (Photoshop, Illustrator, Premiere Pro, After Effects)**
-- ⚡ Fun fact: **_add something fun about yourself_**
+- 🔭 Currently working on: **[AuraStream](https://github.com/TechyGuy69/AuraStream)**
+- 🌱 Currently learning: **Machine Learning, System Design, building full projects end to end**
+- 🤝 Open to collaborating on: **open source, web apps, AI/ML projects, software development**
+- 💬 Ask me about: **React, TypeScript, Python, cloud deployments, Firebase/Supabase, or any other tech problem**
+- 🎨 Also into: **design, video editing and tech fixing (Photoshop, Illustrator, Premiere Pro, After Effects)**
+- ⚡ Fun fact: **I can repair computers, laptops and mobile phones**
 
 ---
 
@@ -123,13 +124,26 @@ I'm a developer from India who loves turning ideas into working products — fro
 
 ---
 
+## 🎬 YouTube
+
+<p align="center">
+  <a href="https://youtube.com/channel/UCwhJOlkcs2_d00tUUWEXKEg">
+    <img src="https://img.shields.io/badge/Watch%20%26%20Subscribe%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube"/>
+  </a>
+</p>
+
+<p align="center">Tech tutorials, projects and fixes. Subscribe to stay updated!</p>
+
+---
+
 ## 📌 Featured Projects
 
-> Replace these with your best repos. GitHub also lets you pin up to 6 on your profile.
+> AuraStream is my current main project. Replace the other rows with your best repos. GitHub also lets you pin up to 6 on your profile.
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [**Project One**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `React` `TypeScript` |
+| [**AuraStream**](https://github.com/TechyGuy69/AuraStream) | Currently building, add a one-line description | _add stack_ |
+| [**Project Two**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `React` `TypeScript` |
 | [**Project Two**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Python` `PyTorch` |
 | [**Project Three**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Firebase` `Tailwind` |
 
