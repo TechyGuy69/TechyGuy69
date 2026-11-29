@@ -101,7 +101,14 @@ I'm a developer from India who loves turning ideas into working products — fro
 
 ## 📊 GitHub Stats
 
-<p align="center"> <img height="170" src="https://github-readme-stats.shion.dev/api?username=TechyGuy69&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" /> <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=TechyGuy69&theme=gotham&hide_border=true&layout=compact" alt="Top languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=TechyGuy69&theme=gotham&hide_border=true" alt="GitHub streak" /> </p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=TechyGuy69&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=TechyGuy69&theme=gotham&hide_border=true&layout=compact" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=TechyGuy69&theme=gotham&hide_border=true" alt="GitHub streak" />
+</p>
 
 
 ## 📈 Contribution Graph
@@ -120,7 +127,7 @@ I'm a developer from India who loves turning ideas into working products — fro
   </a>
 </p>
 
-<p align="center">Tech tutorials, projects and fixes. Subscribe to stay updated!</p>
+<p align="center">Tech tutorials, gadgets & fixes. Subscribe to stay updated!</p>
 
 ---
 
@@ -130,7 +137,7 @@ I'm a developer from India who loves turning ideas into working products — fro
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [**AuraStream**](https://github.com/TechyGuy69/AuraStream) | Currently building, add a one-line description | _add stack_ |
+| [**AuraStream**](https://github.com/TechyGuy69/AuraStream) | Currently building, Stream Like Aura | _React TypeScript_ |
 | [**Project Two**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `React` `TypeScript` |
 | [**Project Three**](https://github.com/TechyGuy69/your-repo) | One-line description of what it does | `Python` `PyTorch` |
 
